@@ -2,6 +2,8 @@
 
 An n8n workflow that acts as a Telegram bot: send it any hackathon problem statement and it instantly replies with 3 structured, AI-generated project ideas powered by Google Gemini.
 
+## Try it here: https://t.me/Hack_idea_gen_bot
+
 ## Demo
 
 **Send a problem statement:**
